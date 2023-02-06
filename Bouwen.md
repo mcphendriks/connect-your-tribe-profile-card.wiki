@@ -1,0 +1,1 @@
+In de bouwfase realiseer ik de beslissingen uit de ontwerpfase in Node, HTML en CSS.
