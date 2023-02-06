@@ -1,0 +1,1 @@
+In de ontwerpfase neem ik ontwerp- beslissingen en zorg ik dat ik precies weet wat ik moet gaan bouwen.
