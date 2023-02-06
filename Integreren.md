@@ -1,0 +1,1 @@
+In de integratiefase voer ik de aanpassingen door zodat iedereen ze kan zien.
