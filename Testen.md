@@ -2,7 +2,7 @@ In de testfase controleer ik of mijn aanpassingen werken zoals bedoeld.
 
 ## Visitekaartje in Node
 
-In de testfase heb ik door middel van in de terminal het commando start uit te voeren de server opgestart en heb ik deze gestop met crtl + C.
+In de testfase heb ik door middel van in de terminal het commando start uit te voeren de server opgestart en heb ik deze terminal gestopt met ctrl + C. Deze fase verliep goed omdat de het resultaat meteen zichtbaar was en goed verliep.
 
 <img width="500" alt="Screenshot 2023-02-06 at 13 45 51" src="https://user-images.githubusercontent.com/106346778/216975021-deb0eb82-347d-414c-9da6-e1d85550f09e.png">
 
