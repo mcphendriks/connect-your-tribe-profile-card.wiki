@@ -5,7 +5,7 @@ Breakdown-schets
 <img width="500" src="https://user-images.githubusercontent.com/106346778/218098285-55187432-49fb-410b-aae0-cfeac57da2d7.jpg">
 
 
-- In schets(1) slide het visitekaartje in een rotate animatie in de pagina. De property transform met de waarde rotate weergeeft de rotate card. Deze property wordt toegepast door gebruikt te maken van de keyframes. Deze frame zorgt ervoor dat die animatie op het juiste moment start en stop. 
+- In schets(1) slide het visitekaartje door een rotate animatie in de pagina. De property transform met de waarde rotate weergeeft de rotate card. Deze property wordt toegepast door gebruikt te maken van de keyframes. Deze frame zorgt ervoor dat die animatie op het juiste moment start en stop. 
 
 - In schets (1.2)
 
