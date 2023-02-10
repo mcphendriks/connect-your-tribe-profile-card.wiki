@@ -17,6 +17,9 @@ Ik heb de commando in de terminal uitgetypt en heb de applicatie server local ge
 
 ### 2. Visitekaartje met REST API en JSON
 
+In de 2e analysefase ben ik begonnen met het aanvullen van mijn gegegeven in WHOIS API. 
+Vervolgens heb besloten 
+
 
 
 
