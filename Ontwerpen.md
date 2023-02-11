@@ -7,9 +7,11 @@ Breakdown-schets
 
 - In schets(1) slide het visitekaartje door een rotate animatie in de pagina. De property transform met de waarde rotate weergeeft de rotate card. Deze property wordt toegepast door gebruikt te maken van de keyframes. Deze frame zorgt ervoor dat die animatie op het juiste moment start en stop. 
 
-- In schets (1.2)
+- In schets (1.2) positioneert het visitekaartje zich in het midden van de pagina. De icons komen naar voren als de gebruiker met de muis eroverheen hovert. 
 
-- In schets (1.3)
+
+- In schets (1.3) stretch het visitekaartje uit na een aantal seconden waarin er een paragraaf wordt weergegeven. Hiervoor gebruik de transform ease out. 
+
 
 HIFI-schets in Figma 
 
