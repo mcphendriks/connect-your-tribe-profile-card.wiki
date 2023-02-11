@@ -8,3 +8,35 @@ Eerst heb ik de mappen onder public ingericht als [public/styles](https://github
 
 
 ## 1. Visitekaartje met REST API en JSON
+
+Deze code in geschreven in CSS, ik heb hier gebruikt gemaakt van custom properties om de stijl te vereenvoudigen en consistent te houden. 
+
+
+```
+:root {
+  --background-clr: linear-gradient(
+    89.54deg,
+    #0b1944 10.58%,
+    #2498c9 39.03%,
+    #d9d9d9 64.72%,
+    #fffbf5 91.26%
+  );
+  --line-height: 1.5;
+  --font-weight: 400;
+  --font-title-size: 1.25rem;
+  --font-paragraph-size: 1rem;
+}
+```
+
+Deze code is geschreven in JavaScript en doet een ophaal API verzoek om gegevens op te halen van de URL.
+
+```
+const url ='https://whois.fdnd.nl/api/v1/member/mcphendriks'
+const data = await fetch(url).then((response) => response.json())
+```
+Deze code is geschreven in JavaScript (EJS). In (src) plaats ik de member.avatar waarde, deze waar is een object dat wordt doorgegeven aan de EJS-template.
+
+```
+<img src="<%- member.avatar %>" alt="/">  
+<h1>Hi, my name is <%- member.name %></h1>
+```
