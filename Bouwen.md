@@ -11,7 +11,6 @@ Eerst heb ik de mappen onder public ingericht als [public/styles](https://github
 
 Deze code in geschreven in CSS, ik heb hier gebruikt gemaakt van custom properties om de stijl te vereenvoudigen en consistent te houden. 
 
-
 ```
 :root {
   --background-clr: linear-gradient(
@@ -28,13 +27,13 @@ Deze code in geschreven in CSS, ik heb hier gebruikt gemaakt van custom properti
 }
 ```
 
-Deze code is geschreven in JavaScript en doet een ophaal API verzoek om gegevens op te halen van de URL.
+Deze code is geschreven in JavaScript en doet een ophaal API verzoek om gegevens op te halen van de URL. fetch(), wordt gebruikt om een ​​callback-functie uit te voeren die wordt uitgevoerd wanneer de Promise is opgelost. De await wordt gebruikt om te wachten op de voltooiing van de Promise, voordat u doorgaat naar de volgende code regel.
 
 ```
 const url ='https://whois.fdnd.nl/api/v1/member/mcphendriks'
 const data = await fetch(url).then((response) => response.json())
 ```
-Deze code is geschreven in JavaScript (EJS). In (src) plaats ik de member.avatar waarde, deze waar is een object dat wordt doorgegeven aan de EJS-template.
+Deze code is geschreven in JavaScript (EJS). In (src) plaats ik de member.avatar waarde, deze waarde is een object dat wordt doorgegeven aan de EJS-template. 
 
 ```
 <img src="<%- member.avatar %>" alt="/">  
