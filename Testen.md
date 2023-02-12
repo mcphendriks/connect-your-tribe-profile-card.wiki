@@ -18,6 +18,8 @@ Uit de validatie check die is uitgevoerd op mijn HTML code, worden de onderstaan
 
 <img width="450" alt="Screenshot 2023-02-12 at 15 04 35" src="https://user-images.githubusercontent.com/106346778/218315746-1ec52197-76ea-40ef-be1c-4928d1cc0c9c.png">
 
+Onderstaand heb ik de Issues per regel uitgelegd in [closed issues](https://github.com/mcphendriks/connect-your-tribe-profile-card/issues?q=is%3Aissue+is%3Aclosed) 
+
 <img width="450" alt="Screenshot 2023-02-12 at 15 19 30" src="https://user-images.githubusercontent.com/106346778/218316557-9891a777-b648-4a76-a24f-ee04763ee6bf.png">
 
 
