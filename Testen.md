@@ -14,7 +14,7 @@ localhost:8000
 
 #### (Optioneel) A11Y test
 
-Uit de validatie check die is uitgevoerd op mijn HTML code, worden de onderstaande errors weergegeven. Deze errors heb ik ingeschoten als Issues. Onderstaand heb ik de Issues per regel uitgelegd en toegelicht hoe de issues is opgelost. 
+Uit de validatie check die is uitgevoerd op mijn HTML code, worden de onderstaande errors weergegeven. Deze errors heb ik ingeschoten als Issues. Onderstaand heb ik de Issues per regel uitgelegd en toegelicht hoe de issues zijn opgelost. 
 
 <img width="450" alt="Screenshot 2023-02-12 at 15 04 35" src="https://user-images.githubusercontent.com/106346778/218315746-1ec52197-76ea-40ef-be1c-4928d1cc0c9c.png">
 
